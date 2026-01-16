@@ -21,6 +21,14 @@ public class HomePage {
 	@FindBy(linkText="Contacts")
 	private WebElement contactslnk;
 	
+	
+	@FindBy(linkText="Products")
+	private WebElement productslnk;
+
+	public WebElement getProductslnk() {
+		return productslnk;
+	}
+
 	@FindBy(linkText="More")
 	private WebElement morelnk;
 	
