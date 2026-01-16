@@ -61,7 +61,7 @@ public class HomePage {
 	public WebElement getCompaignlnk() {
 		return compaignlnk;
 	}
-//business librabries
+//business libraries
 	public void navigateTocampaignlnk() {
 		Actions act = new Actions(driver);
 	  act.moveToElement(morelnk).perform();
