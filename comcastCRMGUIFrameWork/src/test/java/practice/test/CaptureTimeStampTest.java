@@ -1,7 +1,5 @@
 package practice.test;
 
-import sun.util.calendar.BaseCalendar.Date;
-
 public class CaptureTimeStampTest {
 
 	public static void main(String[] args) {

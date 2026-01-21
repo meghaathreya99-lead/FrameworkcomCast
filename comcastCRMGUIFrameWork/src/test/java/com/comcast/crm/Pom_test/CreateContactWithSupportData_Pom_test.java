@@ -11,7 +11,6 @@ import com.comcast.crm.ObjectRepositoryUtility.CreatingNewContactPage;
 import com.comcast.crm.ObjectRepositoryUtility.HomePage;
 import com.comcast.crm.ObjectRepositoryUtility.LoginPage;
 import com.comcast.crm.generic.WebdriverUtility.JavaUtility;
-import com.comcast.crm.generic.WebdriverUtility.WebDriverUtility;
 import com.comcast.crm.generic.fileUtility.ExcelUtility;
 import com.comcast.crm.generic.fileUtility.FileUtility;
 
@@ -21,7 +20,7 @@ import com.comcast.crm.generic.fileUtility.FileUtility;
 		//Create Object
 		FileUtility flib = new FileUtility();
 		ExcelUtility elib = new ExcelUtility();
-		WebDriverUtility wlib = new WebDriverUtility();
+	
 		JavaUtility jlib = new JavaUtility();
 		// common data from properties file						
 		  String BROWSER=flib.getDataFromPropertiesFile("browser");

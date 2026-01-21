@@ -1,7 +1,6 @@
 package com.comcast.crm.Opportunies_test;
 
 import java.io.FileInputStream;
-import java.io.FileNotFoundException;
 import java.time.Duration;
 import java.util.Iterator;
 import java.util.Properties;

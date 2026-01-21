@@ -34,7 +34,7 @@ public class CreateOrgWithIndustries_Pom_test {
 
 		String orgName = elib.getDataFromExcel("org", 4, 2) + jlib.getRandomNumber();
 		String indstries = elib.getDataFromExcel("org", 4, 3);
-		String type = elib.getDataFromExcel("org", 4, 4);
+		//String type = elib.getDataFromExcel("org", 4, 4);
 
 		WebDriver driver = null;
 

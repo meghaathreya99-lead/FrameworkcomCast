@@ -63,11 +63,8 @@
     <artifactId>commons-io</artifactId>
     <version>2.13.0</version>
 </dependency>
-  	<dependency>
-  		<groupId>AdvanceSelenium1</groupId>
-  		<artifactId>AdvanceSelenium1</artifactId>
-  		<version>0.0.1-SNAPSHOT</version>
-  	</dependency>
+ 
+  	
   </dependencies>
   
   
